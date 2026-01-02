@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Serenity Spa</title>
+    <link rel="stylesheet" href="styles.css" />
+
+    <!-- GOOGLE FONT -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- NAV -->
+    <nav>
+      <strong>Serenity Spa</strong>
+      <div>
+        <button
+          class="btn"
+          style="padding: 6px 14px; margin-right: 15px"
+          onclick="toggleDarkMode()"
+        >
+          🌙
+        </button>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a onclick="openModal()">Book</a>
+      </div>
+    </nav>
+
+    <!-- Video -->
+    <!-- <video  style="width:100%; max-width:900px;" 
+    controls
+    autoplay 
+    muted 
+    loop>
+  <source src="background.mp4">
+</video> -->
+
+    <!-- HEADER -->
+    <header>
+      <div>
+        <h1>Relax. Restore. Rejuvenate.</h1>
+        <p>Your luxury escape from everyday stress</p>
+        <button class="btn" onclick="openModal()">Book Appointment</button>
+      </div>
+    </header>
+
+    <!-- SECTIONS -->
+    <section id="services">
+      <h2>Our Services</h2>
+      <div class="services">
+        <div class="card">Massage Therapy</div>
+        <div class="card">Facials</div>
+        <div class="card">Body Treatments</div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About Us</h2>
+      <div class="about">
+        <p>
+          Serenity Spa is dedicated to helping you unwind with personalized
+          treatments delivered by licensed professionals.
+        </p>
+        <img
+          src="https://images.unsplash.com/photo-1540555700478-4be289fbecef"
+        />
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <div class="cta">
+      <h2>Your Moment of Peace Awaits</h2>
+      <a href="#" class="btn">Schedule Now</a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>© 2025 Serenity Spa</footer>
+
+    <!-- MODAL -->
+    <div class="modal" id="modal">
+      <div class="modal-content">
+        <h3>Book Appointment</h3>
+        <input type="text" placeholder="Full Name" required />
+        <input type="email" placeholder="Email" required />
+        <select>
+          <option>Massage</option>
+          <option>Facial</option>
+          <option>Body Treatment</option>
+        </select>
+        <button class="btn" onclick="closeModal()">Submit</button>
+      </div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+  </body>
+</html>
