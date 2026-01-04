@@ -27,7 +27,7 @@
         </button>
         <a href="#services">Services</a>
         <a href="#about">About</a>
-        <a onclick="openModal()">Book</a>
+        <button class="modalbtn" id="openModal" onclick="openModal()">Book</button>
       </div>
     </nav>
 
@@ -85,8 +85,10 @@
     <div class="modal" id="modal">
       <div class="modal-content">
         <h3>Book Appointment</h3>
-        <input type="text" placeholder="Full Name" required />
-        <input type="email" placeholder="Email" required />
+        <form>
+          <input type="text" placeholder="Full Name" required />
+          <input type="email" placeholder="Email" required />
+        </form>
         <select>
           <option>Massage</option>
           <option>Facial</option>
